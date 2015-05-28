@@ -3,3 +3,4 @@
 
 1. Eric Yu, eric.yu@testritegroup.com, 時間都可以配合.
 2. Ken Chang, ken1106@gmail.com, 週三或週四不能加班(不定期)
+3. Elmaz Yu, elmaz.yu@testritegroup.com, 週一、週二不能

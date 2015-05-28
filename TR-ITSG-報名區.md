@@ -9,6 +9,7 @@
 6. Bennet Chen, bennet.chen@testritegroup.com, 儘量配合
 7. [Pogi Lin](https://github.com/PogiLin), pogi.lin@testritegroup.com, 時間都可以配合
 8. Lewis.chen, lewis.chen@testritegroup.com,每天都在加班中 上版完成即可
+9. Louise Kuo ， louisekuoning@gmail.com 我週三或週四晚上皆可
 
 
 

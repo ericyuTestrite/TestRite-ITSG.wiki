@@ -2,3 +2,4 @@
 寫下您的大名及 email, 還有"不能"加班的 weekday (例如: 星期一, 星期二...)
 
 1. Eric Yu, eric.yu@testritegroup.com, 時間都可以配合.
+2. Ken Chang, ken1106@gmail.com, 週三或週四不能加班(不定期)

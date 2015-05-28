@@ -1,1 +1,1 @@
-Louise louisekuoning@gmail.com 我週三或週四晚上皆可
+Louise Kuo ， louisekuoning@gmail.com 我週三或週四晚上皆可

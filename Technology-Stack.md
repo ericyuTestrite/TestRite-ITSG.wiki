@@ -1,0 +1,14 @@
+# 開發必需工具(事先安裝)
+* [[Android SDK 下載| http://developer.android.com/sdk/index.html#Other]] - Android SDK
+* [[nodeJs 下載| https://nodejs.org/]]
+* [[Java SDK 下載| http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html]]
+* [[Apache Ant 下載| http://ant.apache.org/bindownload.cgi]]
+* [[Sublime Text 文字編輯器(Commercial Trail)| http://www.sublimetext.com/]]
+
+# 技術框架及工具
+* [[AngularJS|https://angularjs.org/]]-Single Page Applicaition Framework
+* [[Twitter Bootstrap|http://getbootstrap.com/]] - RWD HTML5/CSS3 Framework
+* [[Apache Cordova|https://cordova.apache.org/]] - Hybrid Mobile Application
+
+# 基礎教學文章
+* CSS/SASS- [[SASS基本使用教學：變數、函式、繼承、巢狀撰寫|http://jishus.org/?p=874]]

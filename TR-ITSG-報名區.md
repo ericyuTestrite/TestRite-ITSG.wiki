@@ -8,3 +8,7 @@
 5. Benjamin Xu, frostslow@gmail.com, 周五晚上不能加班
 6. Bennet Chen, bennet.chen@testritegroup.com, 儘量配合
 7. [Pogi Lin](https://github.com/PogiLin), pogi.lin@testritegroup.com, 時間都可以配合
+
+
+
+目前看起來, 週三或四晚上是最大的交集...

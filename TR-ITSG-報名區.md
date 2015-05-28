@@ -7,3 +7,4 @@
 4. Jack Lo, lowenyend@gmail.com, 星期五晚上不能加班
 5. Benjamin Xu, frostslow@gmail.com, 周五晚上不能加班
 6. Bennet Chen, bennet.chen@testritegroup.com, 儘量配合
+7. Pogi Lin, pogi.lin@testritegroup.com, 時間都可以配合

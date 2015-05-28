@@ -5,3 +5,4 @@
 2. Ken Chang, ken1106@gmail.com, 週三或週四不能加班(不定期)
 3. Elmaz Yu, elmaz.yu@testritegroup.com, 週一、週二不能
 4. Jack Lo, lowenyend@gmail.com, 星期五晚上不能加班
+5. Benjamin Xu, frostslow@gmail.com, 周五晚上不能加班

@@ -13,3 +13,4 @@
 
 # 基礎教學文章
 * CSS/SASS- [[SASS基本使用教學：變數、函式、繼承、巢狀撰寫|http://jishus.org/?p=874]]
+* [[快速學習 html5 css3 影片(Youtube)|https://www.youtube.com/results?search_query=html5+and+css3+in+15+min]]

@@ -3,7 +3,7 @@
 * [[NodeJs 下載| https://nodejs.org/]]
 * [[Java SDK 下載| http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html]]
 * [[Apache Ant 下載| http://ant.apache.org/bindownload.cgi]]
-* [[Sublime Text 文字編輯器(Commercial Trail)| http://www.sublimetext.com/]]
+* [[Sublime Text 文字編輯器(Commercial Trial)| http://www.sublimetext.com/]]
 
 # 技術框架及工具
 * [[AngularJS|https://angularjs.org/]]-Single Page Applicaition Framework

@@ -10,7 +10,7 @@
 7. [Pogi Lin](https://github.com/PogiLin), pogi.lin@testritegroup.com, 時間都可以配合
 8. Lewis.chen, lewis.chen@testritegroup.com,每天都在加班中 上版完成即可
 9. Louise Kuo ， louisekuoning@gmail.com 我週三或週四晚上皆可
-10. jie, 希望是週一晚上
+10. jie, jiechau@gmail.com 希望是週一晚上
 
 
 

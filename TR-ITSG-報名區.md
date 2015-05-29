@@ -12,6 +12,6 @@
 9. Louise Kuo ， louisekuoning@gmail.com 我週三或週四晚上皆可
 10. jie, jiechau@gmail.com 希望是週一晚上
 11. Sky, sky.yuan@gmail.com 儘量配合
-
+12. Miguel Lee, joudgelee@yahoo.com.tw,時間都可以配合.
 
 目前看起來, 週三或四晚上是最大的交集...

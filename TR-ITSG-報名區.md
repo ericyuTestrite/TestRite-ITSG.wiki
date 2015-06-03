@@ -14,6 +14,7 @@
 11. Sky, sky.yuan@gmail.com 儘量配合
 12. Miguel Lee, joudgelee@yahoo.com.tw,時間都可以配合.
 13. Yahsiu Lee, yahsiu.lee@testritegroup.com, 時間都可以配合
-14. John Chang, john.chang@testritegroup.com, 時間都可以配合 
+14. John Chang, john.chang@testritegroup.com, 時間都可以配合
+15. Max Chen, max.chen@testritegroup.com,  時間都可以配合
 
 目前看起來, 週三或四晚上是最大的交集...

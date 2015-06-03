@@ -16,6 +16,6 @@
 13. Yahsiu Lee, yahsiu.lee@testritegroup.com, 時間都可以配合
 14. John Chang, john.chang@testritegroup.com, 時間都可以配合
 15. Max Chen, max.chen@testritegroup.com,  時間都可以配合
-16. Andrew Chou, andrew.chou@testritegroup.com,  周一到周五晚上不能加班
+16. Andrew Chou, andrew.chou@testritegroup.com,  周一到周五晚上盡可能不加班
 
 目前看起來, 週三或四晚上是最大的交集...

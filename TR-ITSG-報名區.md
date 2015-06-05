@@ -1,6 +1,4 @@
-參加的第一個任務就是申請一個 Github 帳號, 並在這裡修改把自己的報名資料加上去.
-寫下您的大名及 email, 還有"不能"加班的 weekday (例如: 星期一, 星期二...)
-
+以下是目前參與的成員:
 1. Eric Yu, eric.yu@testritegroup.com, 時間都可以配合.
 2. Ken Chang, ken1106@gmail.com, 週三或週四不能加班(不定期)
 3. Elmaz Yu, elmaz.yu@testritegroup.com, 週一、週二不能
@@ -17,5 +15,3 @@
 14. John Chang, john.chang@testritegroup.com, 時間都可以配合
 15. Max Chen, max.chen@testritegroup.com,  時間都可以配合
 16. Andrew Chou, andrew.chou@testritegroup.com,  周一到周五晚上盡可能不加班
-
-目前看起來, 週三或四晚上是最大的交集...
